@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Lender</title>
+
+<link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">
+
+🏦 SmartLender
+
+</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#features">Features</a></li>
+
+<li><a href="#stats">Statistics</a></li>
+
+<li><a href="#footer">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<div class="left">
+
+<h1>
+
+Smart <span>Lender</span>
+
+</h1>
+
+<h2 style="margin-bottom:20px;">
+
+AI Powered Loan Approval Prediction
+
+</h2>
+
+<p>
+
+Smart Lender is a Machine Learning powered web application that predicts
+loan eligibility using Decision Tree, Random Forest, KNN and XGBoost.
+The system helps banks make quick, accurate and secure lending decisions.
+
+</p>
+
+<div class="buttons">
+
+<a href="/predict" class="btn">
+
+Start Prediction
+
+</a>
+
+<a href="#features" class="btn2">
+
+Learn More
+
+</a>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<img src="{{ url_for('static', filename='images/ai.png') }}" alt="AI Image">
+</div>
+
+</section>
+
+<!-- Statistics -->
+
+<section class="stats" id="stats">
+
+<div class="stat-card">
+
+<h2>94.7%</h2>
+
+<p>Training Accuracy</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>81.1%</h2>
+
+<p>Testing Accuracy</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>614</h2>
+
+<p>Loan Records</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>4</h2>
+
+<p>ML Algorithms</p>
+
+</div>
+
+</section>
+
+<!-- Features -->
+
+<section class="features" id="features">
+
+<h1 class="section-title">
+
+Why Choose Smart Lender?
+
+</h1>
+
+<div class="feature-grid">
+
+<div class="feature">
+
+<i class="fa-solid fa-bolt"></i>
+
+<h3>Fast Loan Approval</h3>
+
+<p>
+
+Instant prediction using trained Machine Learning models.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<h3>Secure Analysis</h3>
+
+<p>
+
+Applicant information is analyzed securely using intelligent models.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h3>High Accuracy</h3>
+
+<p>
+
+XGBoost delivers highly accurate loan approval predictions.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-brain"></i>
+
+<h3>AI Powered</h3>
+
+<p>
+
+Uses Artificial Intelligence for smarter credit evaluation.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-money-check-dollar"></i>
+
+<h3>Risk Detection</h3>
+
+<p>
+
+Detects high-risk applicants before loan approval.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-building-columns"></i>
+
+<h3>Bank Friendly</h3>
+
+<p>
+
+Designed for banks and financial institutions.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer id="footer">
+
+<h2>
+
+Smart Lender
+
+</h2>
+
+<br>
+
+<p>
+
+AI Powered Loan Approval Prediction System
+
+</p>
+
+<br>
+
+<p>
+
+Developed using Python | Flask | Machine Learning | XGBoost
+
+</p>
+
+<br>
+
+<p>
+
+© 2026 Smart Lender Project
+
+</p>
+
+</footer>
+
+</body>
+
+</html>

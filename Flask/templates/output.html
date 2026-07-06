@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Loan Prediction Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+        🏦 SmartLender
+    </div>
+
+    <ul>
+
+        <li><a href="/">Home</a></li>
+
+        <li><a href="/predict">New Prediction</a></li>
+
+    </ul>
+
+</nav>
+
+<div class="result-card">
+
+{% if prediction == "Loan Approved" or prediction == "Loan Approved ✅" %}
+
+<i class="fa-solid fa-circle-check success-icon"></i>
+
+<h1>Congratulations!</h1>
+
+<h2 class="approved">{{ prediction }}</h2>
+
+<p>
+
+The applicant satisfies the eligibility requirements and is likely to repay the loan successfully.
+
+</p>
+
+{% else %}
+
+<i class="fa-solid fa-circle-xmark reject-icon"></i>
+
+<h1>Prediction Result</h1>
+
+<h2 class="rejected">{{ prediction }}</h2>
+
+<p>
+
+The application appears to have a higher lending risk.
+
+</p>
+
+{% endif %}
+
+<br>
+
+<a href="/predict">
+
+<button>
+
+<i class="fa-solid fa-rotate-right"></i>
+
+Predict Another Loan
+
+</button>
+
+</a>
+
+</div>
+
+<footer>
+
+<p>
+
+Smart Lender • AI Powered Loan Approval Prediction
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
